@@ -1,20 +1,37 @@
-# Hi 👋, I'm Abhay Singh
+<h1 align="center">
+    👋 Hey! I'm Abhay Singh 🚀
+</h1>
+
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&duration=3000&pause=1000&color=36BCF7&center=true&vCenter=true&width=700&lines=B.Tech+Computer+Science+%26+Engineering+Student;Software+Development+Enthusiast;DSA+%26+Problem+Solving+Learner;Web+Development+Enthusiast;AI+%26+Machine+Learning+Explorer" alt="Typing SVG" />
+</p>
+
+<p align="center">
+  <a href="https://github.com/singhabhay99">
+    <img src="https://komarev.com/ghpvc/?username=singhabhay99&label=Profile%20Views&color=0e75b6&style=flat" alt="Profile Views"/>
+  </a>
+  <a href="https://github.com/singhabhay99?tab=followers">
+    <img src="https://img.shields.io/github/followers/singhabhay99?label=Followers&style=flat&color=0e75b6" alt="GitHub Followers"/>
+  </a>
+</p>
 
 ---
 
-## 🚀 About Me
+## 🧑‍💻 About Me
 
-I'm a **Computer Science & Engineering student** passionate about software development, problem solving, and building practical applications.
+I'm a **B.Tech Computer Science & Engineering student** passionate about technology, software development, and problem solving.
 
-I enjoy turning ideas into working projects while continuously improving my understanding of computer science and modern technologies.
+I enjoy building projects, learning new technologies, and turning ideas into practical applications. My goal is to continuously improve my technical skills and grow into a strong **Software Engineer**.
 
-* 🎓 Pursuing **B.Tech in Computer Science & Engineering**
-* 💻 Passionate about **Software Development & Problem Solving**
-* 🧠 Strengthening my **Data Structures & Algorithms** skills
-* 🌐 Exploring **Web Development & Modern Software Technologies**
-* 🤖 Exploring **Artificial Intelligence & Machine Learning**
-* 🚀 Building projects to learn through practical experience
-* 🎯 Focused on becoming a strong **Software Engineer**
+- 🎓 Pursuing **B.Tech in Computer Science & Engineering**
+- 💻 Passionate about **Software Development**
+- 🧠 Currently strengthening **Data Structures & Algorithms**
+- 🌐 Exploring **Web Development**
+- 🤖 Exploring **Artificial Intelligence & Machine Learning**
+- ☕ Building applications using **Java, C++, Python & JavaScript**
+- 🐙 Learning and growing through **Git & GitHub**
+- 🚀 Interested in building **real-world projects**
+- 🎯 Working towards becoming a **strong Software Engineer**
 
 ---
 
@@ -22,132 +39,153 @@ I enjoy turning ideas into working projects while continuously improving my unde
 
 ### 💻 Programming Languages
 
-`C++` `Java` `Python` `JavaScript`
+<p>
+  <img src="https://skillicons.dev/icons?i=cpp,java,python,js" />
+</p>
 
 ### 🌐 Web Development
 
-`HTML` `CSS` `JavaScript`
+<p>
+  <img src="https://skillicons.dev/icons?i=html,css,js" />
+</p>
 
-### 🧠 Core Computer Science
+### 🧠 Computer Science
 
-`Data Structures & Algorithms`
-`Object-Oriented Programming`
-`DBMS`
-`Operating Systems`
-`Computer Networks`
+<p>
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,idea" />
+</p>
 
-### 🔧 Tools & Technologies
+**Core Concepts**
 
-`Git` `GitHub` `VS Code` `IntelliJ IDEA`
+`Data Structures & Algorithms` • `Object-Oriented Programming` • `DBMS` • `Operating Systems` • `Computer Networks`
 
 ### 🤖 Exploring
 
-`Artificial Intelligence` `Machine Learning` `Data Science`
+`Artificial Intelligence` • `Machine Learning` • `Data Science`
 
 ---
 
 ## 🧠 Core Interests
 
-* Software Development
-* Data Structures & Algorithms
-* Problem Solving
-* Web Development
-* Artificial Intelligence
-* Machine Learning
-* Open Source
-* Building Real-World Applications
+<table>
+<tr>
+<td>💻 Software Development</td>
+<td>🧩 Data Structures & Algorithms</td>
+</tr>
+<tr>
+<td>🌐 Web Development</td>
+<td>🤖 Artificial Intelligence</td>
+</tr>
+<tr>
+<td>📊 Machine Learning</td>
+<td>🔍 Problem Solving</td>
+</tr>
+<tr>
+<td>🐙 Open Source</td>
+<td>🚀 Real-World Projects</td>
+</tr>
+</table>
 
 ---
 
-## 📌 Featured Work
+## 🚀 Featured Projects
 
-### 🔹 AI ChatBot
+### 🤖 AI ChatBot
 
-A Java Swing-based desktop chatbot application featuring interactive conversations, calculator functionality, chat history, dark mode and typing effects.
+A Java Swing-based desktop chatbot application designed to provide an interactive conversational experience.
 
-**Tech:** `Java` `Java Swing` `OOP`
+**Features:**
+
+- 💬 Interactive chatbot interface
+- 🧮 Calculator functionality
+- 🌙 Dark mode
+- 📝 Chat history
+- ⌨️ Typing animation
+- 🖥️ Desktop GUI
+
+**Tech Stack:** `Java` `Java Swing` `OOP`
+
+🔗 **Repository:**  
+https://github.com/singhabhay99/CodeAlpha_AIChatBot
 
 ---
 
-### 🔹 Student Grade Tracker
+### 🎓 Student Grade Tracker
 
-A Java-based application for managing student records, grades and academic data using file handling.
+A Java-based application for managing student records and academic grades using object-oriented programming and file handling.
 
-**Tech:** `Java` `OOP` `File Handling`
+**Features:**
+
+- 👨‍🎓 Student record management
+- 📊 Grade management
+- 📁 File handling
+- 🧮 Grade calculation
+- 💻 Console-based interface
+
+**Tech Stack:** `Java` `OOP` `File Handling`
+
+🔗 **Repository:**  
+https://github.com/singhabhay99/CodeAlpha_StudentGradeTracker
 
 ---
 
-### 🔹 More Projects Coming Soon...
+### 💡 More Projects Coming Soon...
 
-Currently working on new projects focused on **software development, problem solving, web technologies and AI/ML**.
+I'm currently working on new projects focused on:
+
+`Software Development` • `DSA` • `Web Development` • `AI/ML`
+
+> 🚀 **Learning by building, improving through practice.**
 
 ---
 
 ## 📊 GitHub Analytics
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=singhabhay99&show_icons=true&theme=tokyonight&hide_border=true" />
+  <img 
+    src="https://github-readme-stats.vercel.app/api?username=singhabhay99&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github"
+    alt="Abhay's GitHub Stats"
+  />
 </p>
 
 <p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=singhabhay99&theme=tokyonight&hide_border=true" />
+  <img 
+    src="https://streak-stats.demolab.com?user=singhabhay99&theme=tokyonight&hide_border=true"
+    alt="Abhay's GitHub Streak"
+  />
+</p>
+
+<p align="center">
+  <img 
+    src="https://github-readme-stats.vercel.app/api/top-langs/?username=singhabhay99&layout=compact&theme=tokyonight&hide_border=true"
+    alt="Top Languages"
+  />
+</p>
+
+---
+
+## 📈 My GitHub Activity
+
+<p align="center">
+  <img 
+    src="https://github-readme-activity-graph.vercel.app/graph?username=singhabhay99&theme=tokyo-night&hide_border=true"
+    alt="GitHub Activity Graph"
+  />
 </p>
 
 ---
 
 ## 🧠 Currently Focused On
 
-* 📚 Data Structures & Algorithms
-* 💻 Building Software Projects
-* 🌐 Improving Web Development Skills
-* 🤖 Exploring AI/ML
-* 🐙 Becoming more active on GitHub
-* 🚀 Building projects that solve real-world problems
-
----
-
-## 🎯 Goals
-
-* Become a strong Software Engineer
-* Build impactful real-world applications
-* Improve problem-solving & DSA skills
-* Contribute to Open Source
-* Gain strong software engineering internships
-* Continuously learn and experiment with new technologies
-
----
-
-## 🤝 Connect With Me
-
-📧 **Email:** YOUR_EMAIL
-
-💼 **LinkedIn:** YOUR_LINKEDIN
-
-🐙 **GitHub:** [@singhabhay99](https://github.com/singhabhay99)
-
----
-
-## ⚡ My Developer Philosophy
-
-```javascript
-const abhay = {
-    role: "Computer Science Student",
-    mindset: "Builder",
-    approach: "Learn by building",
-    interests: [
-        "Software Development",
-        "DSA",
-        "Web Development",
-        "AI/ML"
-    ],
-    goal: "Become a strong Software Engineer"
-};
-
-console.log("Learn → Build → Improve → Repeat 🚀");
-```
-
----
-
-### 💙 Thanks for visiting my profile!
-
-**Always learning. Always building. Always improving. 🚀**
+```text
+📚 Data Structures & Algorithms
+        ↓
+🧩 Problem Solving
+        ↓
+💻 Software Development
+        ↓
+🌐 Web Development
+        ↓
+🤖 AI / Machine Learning
+        ↓
+🚀 Building Real-World Projects
