@@ -1,61 +1,75 @@
-# Hey there! 👋 I'm Abhay Singh
-
-### 💻 B.Tech CSE Student | Software Developer | Tech Enthusiast
-
-I'm a Computer Science & Engineering student passionate about **building useful software, solving problems, and continuously learning new technologies**.
-
-I enjoy turning ideas into projects and exploring how technology can be used to solve real-world problems. Currently, I'm focused on strengthening my **programming, Data Structures & Algorithms, software development, and AI/ML fundamentals**.
+# Hi 👋, I'm Abhay Singh
 
 ---
 
 ## 🚀 About Me
 
-* 🎓 B.Tech in **Computer Science & Engineering**
+I'm a **Computer Science & Engineering student** passionate about software development, problem solving, and building practical applications.
+
+I enjoy turning ideas into working projects while continuously improving my understanding of computer science and modern technologies.
+
+* 🎓 Pursuing **B.Tech in Computer Science & Engineering**
 * 💻 Passionate about **Software Development & Problem Solving**
-* 🧠 Currently improving my **Data Structures & Algorithms**
-* 🌐 Exploring **Web Development**
-* 🤖 Interested in **Artificial Intelligence & Machine Learning**
-* ☕ Building projects with **Java, C++, Python & JavaScript**
-* 🔍 Always curious about how things work under the hood
-* 🚀 My goal is to become a strong **Software Engineer** and build technology that creates real-world impact
+* 🧠 Strengthening my **Data Structures & Algorithms** skills
+* 🌐 Exploring **Web Development & Modern Software Technologies**
+* 🤖 Exploring **Artificial Intelligence & Machine Learning**
+* 🚀 Building projects to learn through practical experience
+* 🎯 Focused on becoming a strong **Software Engineer**
 
 ---
 
 ## 🛠️ Tech Stack
 
-### 👨‍💻 Programming Languages
+### 💻 Programming Languages
 
-`C++` `Java` `Python` `JavaScript` `HTML` `CSS`
+`C++` `Java` `Python` `JavaScript`
 
 ### 🌐 Web Development
 
 `HTML` `CSS` `JavaScript`
 
-### 🧠 Computer Science
+### 🧠 Core Computer Science
 
-`Data Structures & Algorithms` `Object-Oriented Programming` `DBMS` `Operating Systems` `Computer Networks`
+`Data Structures & Algorithms`
+`Object-Oriented Programming`
+`DBMS`
+`Operating Systems`
+`Computer Networks`
+
+### 🔧 Tools & Technologies
+
+`Git` `GitHub` `VS Code` `IntelliJ IDEA`
 
 ### 🤖 Exploring
 
 `Artificial Intelligence` `Machine Learning` `Data Science`
 
-### 🔧 Tools
+---
 
-`Git` `GitHub` `VS Code` `IntelliJ IDEA`
+## 🧠 Core Interests
+
+* Software Development
+* Data Structures & Algorithms
+* Problem Solving
+* Web Development
+* Artificial Intelligence
+* Machine Learning
+* Open Source
+* Building Real-World Applications
 
 ---
 
-## 🚀 Featured Projects
+## 📌 Featured Work
 
-### 🤖 AI ChatBot
+### 🔹 AI ChatBot
 
-A Java Swing-based desktop chatbot featuring interactive conversations, calculator functionality, chat history, dark mode and typing effects.
+A Java Swing-based desktop chatbot application featuring interactive conversations, calculator functionality, chat history, dark mode and typing effects.
 
 **Tech:** `Java` `Java Swing` `OOP`
 
 ---
 
-### 🎓 Student Grade Tracker
+### 🔹 Student Grade Tracker
 
 A Java-based application for managing student records, grades and academic data using file handling.
 
@@ -63,62 +77,77 @@ A Java-based application for managing student records, grades and academic data 
 
 ---
 
-### 💡 More Projects Coming Soon...
+### 🔹 More Projects Coming Soon...
 
-I'm continuously working on new projects to strengthen my development skills and explore new areas of Computer Science.
+Currently working on new projects focused on **software development, problem solving, web technologies and AI/ML**.
 
 ---
 
-## 📚 Currently Learning
+## 📊 GitHub Analytics
 
-```text
-Data Structures & Algorithms
-        ↓
-Problem Solving
-        ↓
-Software Development
-        ↓
-Web Development
-        ↓
-AI / Machine Learning
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=singhabhay99&show_icons=true&theme=tokyonight&hide_border=true" />
+</p>
+
+<p align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=singhabhay99&theme=tokyonight&hide_border=true" />
+</p>
+
+---
+
+## 🧠 Currently Focused On
+
+* 📚 Data Structures & Algorithms
+* 💻 Building Software Projects
+* 🌐 Improving Web Development Skills
+* 🤖 Exploring AI/ML
+* 🐙 Becoming more active on GitHub
+* 🚀 Building projects that solve real-world problems
+
+---
+
+## 🎯 Goals
+
+* Become a strong Software Engineer
+* Build impactful real-world applications
+* Improve problem-solving & DSA skills
+* Contribute to Open Source
+* Gain strong software engineering internships
+* Continuously learn and experiment with new technologies
+
+---
+
+## 🤝 Connect With Me
+
+📧 **Email:** YOUR_EMAIL
+
+💼 **LinkedIn:** YOUR_LINKEDIN
+
+🐙 **GitHub:** [@singhabhay99](https://github.com/singhabhay99)
+
+---
+
+## ⚡ My Developer Philosophy
+
+```javascript
+const abhay = {
+    role: "Computer Science Student",
+    mindset: "Builder",
+    approach: "Learn by building",
+    interests: [
+        "Software Development",
+        "DSA",
+        "Web Development",
+        "AI/ML"
+    ],
+    goal: "Become a strong Software Engineer"
+};
+
+console.log("Learn → Build → Improve → Repeat 🚀");
 ```
 
-I'm focusing on **learning by building**, rather than just learning theory.
-
 ---
 
-## 🎯 My Goals
+### 💙 Thanks for visiting my profile!
 
-* 🚀 Build impactful real-world projects
-* 🧩 Become strong in DSA & problem solving
-* 💻 Become a skilled Software Engineer
-* 🌐 Contribute to Open Source
-* 🤖 Explore AI/ML applications
-* 🏆 Secure strong software engineering internships
-* 📈 Keep learning and improving every day
-
----
-
-## 📊 GitHub
-
-I use GitHub to document my learning journey, build projects, experiment with technologies and share what I create.
-
-**"Learn → Build → Break → Improve → Repeat."**
-
----
-
-## 🤝 Let's Connect
-
-I'm always open to learning, collaborating and discussing interesting ideas around technology.
-
-📧 **Email:** Add your professional email
-
-💼 **LinkedIn:** Add your LinkedIn profile
-
-🌐 **Portfolio:** Coming Soon
-
----
-
-### ⭐ Thanks for visiting my profile!
-
-> *Building today. Learning every day. Preparing for tomorrow.* 🚀
+**Always learning. Always building. Always improving. 🚀**
